@@ -4,6 +4,8 @@
 
 **在线阅读：<https://aqssxlzc.github.io/arthashastra/>**
 
+**下载 EPUB**：<https://github.com/aqssxlzc/arthashastra/releases/latest>（当前发行版 `v.1.0.0-20261205`）
+
 ## 内容
 
 全书依 Kangle 校订本分为十五卷：
